@@ -1,0 +1,14 @@
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/bin/Debug/net9.0/Iteration
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/bin/Debug/net9.0/Iteration.deps.json
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/bin/Debug/net9.0/Iteration.runtimeconfig.json
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/bin/Debug/net9.0/Iteration.dll
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/bin/Debug/net9.0/Iteration.pdb
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/obj/Debug/net9.0/Iteration.GeneratedMSBuildEditorConfig.editorconfig
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/obj/Debug/net9.0/Iteration.AssemblyInfoInputs.cache
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/obj/Debug/net9.0/Iteration.AssemblyInfo.cs
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/obj/Debug/net9.0/Iteration.csproj.CoreCompileInputs.cache
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/obj/Debug/net9.0/Iteration.dll
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/obj/Debug/net9.0/refint/Iteration.dll
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/obj/Debug/net9.0/Iteration.pdb
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/obj/Debug/net9.0/Iteration.genruntimeconfig.cache
+/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/obj/Debug/net9.0/ref/Iteration.dll

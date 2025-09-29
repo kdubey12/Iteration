@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "etlQHg28oi4=",
+  "success": true,
+  "projectFilePath": "/home/kshitij/Documents/code/ALEVEL/Iteration/Iteration/Iteration.csproj",
+  "expectedPackageFiles": [
+    "/home/kshitij/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.9/microsoft.aspnetcore.app.ref.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
